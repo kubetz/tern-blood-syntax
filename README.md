@@ -5,7 +5,11 @@ Markdown and diffs of `.blood` files. It only ships a grammar and runs no code.
 
 ## Install
 
-From a checkout, so that edits to the grammar apply as you save:
+```sh
+tern plugin install github.com/kubetz/tern-blood-syntax
+```
+
+Or from a checkout, so that edits to the grammar apply as you save:
 
 ```sh
 tern plugin link /path/to/blood-syntax
