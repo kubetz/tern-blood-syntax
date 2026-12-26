@@ -1,0 +1,9 @@
+[package]
+name = "tokenize"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+# The version, regex engine and loader Tern uses.
+syntect = { version = "5.3", default-features = false, features = ["parsing", "regex-onig", "yaml-load"] }

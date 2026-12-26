@@ -1,0 +1,27 @@
+#!/usr/bin/env blood
+/// doc comment
+// line comment
+@test @#derive(Eq, "x", 1u8, true, r#fn) @a.b
+pub fn main(x: u32, r#fn: str) -> Result<i64, E> {
+    let a = "plain ${ident} and ${call(x, "nested ${deep + 1} s")} $name $$ \n \u{1F600} end"
+    let b = "${if x { "a" } else { {1} }}" // after
+    let c = r#"raw "quoted" ${no} \n"#
+    let d = r"raw
+spans"
+    let e = b"bytes\x00 ${no}"
+    let f = """
+      block ${a.b} "quote" $$ $x
+      """
+    let g = 'a' + '\'' + '\\' + '\u{41}'
+    let n = 0xFF_u8 + 0o17 + 0b1010u16 + 1_000.5e-3f64 + 1e9 + 42i32 + 1..5 + 0..=9
+    if scope { x } else if a >= b { .Some(1) }
+    scope { fork { x } }
+    scope(max_concurrency = 4) { all { y } }
+    if (race { a }) { b }
+    match x { .A => race, .B => Self.new(self) }
+    for i in xs[0] { continue }
+    while let y = f() { break }
+    let q = quote { ${expr} $(name) $name }
+    simd<f32, 4> buf <u8> x.str a?.b ?? c
+}
+fn g() requires x > 0 ensures y == 1 { ünïcode("é${x}é") }
