@@ -1,0 +1,7 @@
+schema = 1
+id = "blood-syntax"
+name = "Blood Syntax"
+version = "0.1.0"
+description = "Highlights .blood files, blood code blocks and diffs of .blood files."
+icon = "code"
+syntaxes = ["Blood.sublime-syntax"]
